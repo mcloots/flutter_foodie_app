@@ -49,6 +49,7 @@ class RecipeCard extends StatelessWidget {
                       const Icon(Icons.star, size: 16),
                       const SizedBox(width: 4),
                       Text(recipe.rating.toStringAsFixed(1)),
+
                       const Spacer(),
                       FilledButton.icon(
                         onPressed: onTap,
